@@ -1,0 +1,11 @@
+title: Small title
+styles:
+  desktop:
+    default:
+      margin-top: 0px
+      margin-right: 0px
+      margin-bottom: 0px
+      margin-left: 0px
+      font-size: 1.25rem
+      font-weight: "600"
+      line-height: "1.3"

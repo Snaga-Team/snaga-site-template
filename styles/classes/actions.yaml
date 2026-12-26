@@ -1,0 +1,10 @@
+title: Row of buttons
+styles:
+  desktop:
+    default:
+      row-gap: 16px
+      column-gap: 16px
+      display: flex
+      flex-wrap: wrap
+      align-items: center
+      margin-top: 32px

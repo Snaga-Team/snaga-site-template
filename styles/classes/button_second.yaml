@@ -1,0 +1,27 @@
+title: Second button
+styles:
+  desktop:
+    default:
+      padding-top: 12px
+      padding-right: 24px
+      padding-bottom: 12px
+      padding-left: 24px
+      border-top-width: 1px
+      border-top-style: solid
+      border-top-color: var(--snaga-ink)
+      border-right-width: 1px
+      border-right-style: solid
+      border-right-color: var(--snaga-ink)
+      border-bottom-width: 1px
+      border-bottom-style: solid
+      border-bottom-color: var(--snaga-ink)
+      border-left-width: 1px
+      border-left-style: solid
+      border-left-color: var(--snaga-ink)
+      background-color: transparent
+      color: var(--snaga-ink)
+      font-weight: "600"
+      line-height: "1.5"
+      text-decoration-line: none
+    hover:
+      opacity: "0.7"

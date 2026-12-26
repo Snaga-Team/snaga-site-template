@@ -1,0 +1,10 @@
+title: Site width
+styles:
+  desktop:
+    default:
+      margin-top: 0px
+      margin-right: auto
+      margin-bottom: 0px
+      margin-left: auto
+      width: 100%
+      max-width: 1120px

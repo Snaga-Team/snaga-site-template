@@ -2,6 +2,14 @@
 
 A website on SvelteKit with CMS by Snaga. People edit it in `/admin`, and everything they write is stored in YAML files of this repository. You can edit the same files.
 
+## Pages
+
+For everything that stands on a page read `.agents/skills/snaga-create-page/SKILL.md` and nothing else first. In short:
+
+- Never open files with an `editor` whole, and never write their YAML by hand: `pnpm cms page kit`, `outline`, `show`, `put`.
+- Build from built-in elements and the classes in `styles/classes`, so that people can change every part in the admin.
+- Write all sections at once, look at them with `pnpm cms shot`, and repair everything in one go.
+
 ## Where the CMS is
 
 The CMS is the package `@snaga/cms` in `node_modules/@snaga/cms`. Never change it there.
@@ -21,7 +29,7 @@ pnpm cms routes     # public addresses and the files behind them
 pnpm dev            # http://localhost:5173, the admin is at /admin
 ```
 
-`pnpm cms` only reads files, and takes `--json`. Do not guess names of fields and elements, ask: `pnpm cms fields blog`, `pnpm cms components button`, `pnpm cms schema collection`.
+`pnpm cms` takes `--json` and only reads files, except `page put`, `page remove` and `page new`. Do not guess names of fields and elements, ask: `pnpm cms fields blog`, `pnpm cms components button`, `pnpm cms schema collection`.
 
 ## What you can change
 
@@ -58,15 +66,6 @@ When you are not sure that the text is final, write a draft. If a draft is there
 
 People edit in the admin at the same time. Read a file again right before you change it, and change only what you need.
 
-## Create a page
-
-1. `pnpm cms inspect` and `pnpm cms components`: what is there to build from.
-2. `content/pages/<key>.en.yaml` with `title`, `slug` and `editor`. The key is of a-z, 0-9 and `-`, and never changes.
-3. Add `- page: <key>` to `content/pages/tree.yaml`. A page under another one stands in its `children`.
-4. A translation is `<key>.de.yaml`. Its elements keep the ids of the original.
-5. A link in the menu: `navigation/primary`.
-6. `pnpm cms validate`, then open the address from `pnpm cms routes`.
-
 ## Create a component
 
 First look whether a built-in element does the job: `pnpm cms components`. Then:
@@ -102,7 +101,7 @@ An error of `validate` is a broken page: repair it. A warning is worth a look. T
 
 Steps for frequent tasks are in `.agents/skills`. Read `SKILL.md` of the one that fits:
 
-- `snaga-create-page` — a page in the visual editor's format
+- `snaga-create-page` — a page, a section, a template or a translation
 - `snaga-create-component` — a Svelte component that people can use in the admin
 - `snaga-create-collection` — a new kind of entries with its own pages
 - `snaga-build-landing` — a whole landing page, with translations

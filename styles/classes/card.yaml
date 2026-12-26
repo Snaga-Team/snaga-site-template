@@ -1,0 +1,20 @@
+title: Card
+styles:
+  desktop:
+    default:
+      padding-top: 24px
+      padding-right: 24px
+      padding-bottom: 24px
+      padding-left: 24px
+      border-top-width: 1px
+      border-top-style: solid
+      border-top-color: var(--snaga-ink)
+      border-right-width: 1px
+      border-right-style: solid
+      border-right-color: var(--snaga-ink)
+      border-bottom-width: 1px
+      border-bottom-style: solid
+      border-bottom-color: var(--snaga-ink)
+      border-left-width: 1px
+      border-left-style: solid
+      border-left-color: var(--snaga-ink)
