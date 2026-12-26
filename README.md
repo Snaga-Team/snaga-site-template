@@ -1,6 +1,6 @@
 # Site on CMS by Snaga
 
-A small SvelteKit site with [CMS by Snaga](https://github.com/KolpakovK/cms-by-snaga): two pages, a blog with two posts, a menu and a template, in English and German. Every site has its own repository, and the CMS in it is a dependency with an exact version.
+A small SvelteKit site with [CMS by Snaga](https://github.com/Snaga-Team/cms-by-snaga): two pages, a blog with two posts, a menu and a template, in English and German. Every site has its own repository, and the CMS in it is a dependency with an exact version.
 
 ## Start a new site
 
@@ -57,7 +57,7 @@ Tools → Utilities tells when there is a new version, and shows the command.
 2. In a clone on your computer, install the new version, check it and commit:
 
    ```sh
-   pnpm add github:KolpakovK/cms-by-snaga#v0.3.0
+   pnpm add github:Snaga-Team/cms-by-snaga#v0.3.0
    pnpm check && pnpm build
    git commit -am "Update the CMS to 0.3.0"
    git push
