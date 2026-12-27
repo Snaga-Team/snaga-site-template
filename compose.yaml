@@ -10,6 +10,8 @@ services:
       ORIGIN: ${ORIGIN:?Copy .env.example to .env and set ORIGIN}
       SNAGA_SECRET: ${SNAGA_SECRET:?Set SNAGA_SECRET in .env, see .env.example}
       SNAGA_INDEXING: ${SNAGA_INDEXING:-}
+      SNAGA_DEMO: ${SNAGA_DEMO:-}
+      SNAGA_DEMO_URL: ${SNAGA_DEMO_URL:-}
       ADDRESS_HEADER: ${ADDRESS_HEADER:-}
       SMTP_URL: ${SMTP_URL:-}
       SMTP_FROM: ${SMTP_FROM:-}
