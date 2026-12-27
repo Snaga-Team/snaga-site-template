@@ -1,0 +1,12 @@
+title: Lead text
+styles:
+  desktop:
+    default:
+      margin-top: 16px
+      margin-right: 0px
+      margin-bottom: 0px
+      margin-left: 0px
+      max-width: 60ch
+      font-size: 1.25rem
+      line-height: "1.5"
+      text-wrap: pretty
