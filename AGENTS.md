@@ -29,7 +29,7 @@ pnpm cms routes     # public addresses and the files behind them
 pnpm dev            # http://localhost:5173, the admin is at /admin
 ```
 
-`pnpm cms` takes `--json` and only reads files, except `page put`, `page remove` and `page new`. Do not guess names of fields and elements, ask: `pnpm cms fields blog`, `pnpm cms components button`, `pnpm cms schema collection`.
+`pnpm cms` takes `--json` and only reads files, except `page put`, `page remove`, `page new` and `import`. Do not guess names of fields and elements, ask: `pnpm cms fields blog`, `pnpm cms components button`, `pnpm cms schema collection`.
 
 ## What you can change
 
@@ -105,6 +105,7 @@ Steps for frequent tasks are in `.agents/skills`. Read `SKILL.md` of the one tha
 - `snaga-create-component` — a Svelte component that people can use in the admin
 - `snaga-create-collection` — a new kind of entries with its own pages
 - `snaga-build-landing` — a whole landing page, with translations
+- `snaga-import` — content of another site: WordPress, a table, another CMS
 - `snaga-validate-site` — find and repair problems
 
 ## About this site
