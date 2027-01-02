@@ -105,7 +105,7 @@ Steps for frequent tasks are in `.agents/skills`. Read `SKILL.md` of the one tha
 - `snaga-create-component` — a Svelte component that people can use in the admin
 - `snaga-create-collection` — a new kind of entries with its own pages
 - `snaga-build-landing` — a whole landing page, with translations
-- `snaga-import` — content of another site: WordPress, a table, another CMS
+- `snaga-import` — another site: only its content, or the whole site with its design
 - `snaga-validate-site` — find and repair problems
 
 ## About this site
